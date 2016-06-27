@@ -1,0 +1,1 @@
+Mage is a class which excels in dealing magical damage.
