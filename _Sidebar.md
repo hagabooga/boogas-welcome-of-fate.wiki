@@ -1,1 +1,0 @@
-[gg](https://github.com/hagabooga/boogas-welcome-of-fate/wiki/Mage)
